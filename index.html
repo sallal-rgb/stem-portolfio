@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sallal Hussain | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="brand">SALLAL HUSSAIN <span class="dot">•</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="resume.html" class="nav-resume">View My Résumé</a>
+        <button id="themeToggle" class="theme-btn" aria-label="Toggle Dark Mode">Dark Mode</button>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open Navigation">☰</button>
+    </div>
+  </header>
+
+  <!-- Hero / Home Section -->
+  <section id="home" class="hero">
+    <div class="container hero-content">
+      <p class="eyebrow">BBA Student • Film &amp; Interactive Media Enthusiast</p>
+      <h1>Hi! I'm <span class="highlight">Sallal Hussain</span></h1>
+      <p class="lead">
+        Exploring the intersection of business strategy, interactive web programming, and cinema in Los Angeles. 
+        Studying Business Administration and Programming at Pacific States University.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">Explore My Work →</a>
+        <a href="resume.html" class="btn btn-secondary">View My Résumé</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I am an undergraduate Bachelor of Business Administration (BBA) student based in Los Angeles, California, 
+            passionate about film, interactive digital experiences, and how modern media businesses operate.
+          </p>
+          <p>
+            Through my coursework in <strong>STEM205: Introduction to Programming</strong> and Economics for Business, 
+            I enjoy turning creative ideas—from browser games to cinema portals—into functional, user-friendly web projects.
+          </p>
+        </div>
+        <div class="about-card">
+          <h3>Core Interests &amp; Focus</h3>
+          <ul>
+            <li><strong>Business &amp; Strategy:</strong> Operations, Market Analysis, Media &amp; Entertainment</li>
+            <li><strong>Programming:</strong> HTML5, CSS3, JavaScript, GitHub Pages Deployment</li>
+            <li><strong>Creative Media:</strong> Cinema Concepts, Interactive Storytelling, Visual Aesthetics</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section with Interactive Category Filter -->
+  <section id="projects" class="section section-alt">
+    <div class="container">
+      <div class="projects-header">
+        <div>
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-subtitle">Filter projects by category to explore my real GitHub Pages builds and coursework.</p>
+        </div>
+        <!-- Interactive Filter Controls -->
+        <div class="filter-controls" role="group" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-category="all">All Projects</button>
+          <button class="filter-btn" data-category="programming">Programming &amp; Games</button>
+          <button class="filter-btn" data-category="media">Cinema &amp; Media</button>
+          <button class="filter-btn" data-category="business">Business &amp; Strategy</button>
+        </div>
+      </div>
+
+      <p id="filterStatus" class="filter-status">Showing all 3 projects.</p>
+
+      <div class="projects-grid" id="projectsGrid">
+        <!-- Project 1 -->
+        <article class="project-card" data-category="programming">
+          <span class="tag">Programming &amp; Games</span>
+          <h3>Neon Cyber Runner (Browser Arcade Game)</h3>
+          <p>
+            Built an interactive cyberpunk arcade runner experience hosted on GitHub Pages featuring score and high-score 
+            tracking, responsive controls, and neon UI styling.
+          </p>
+          <p class="tech-stack"><strong>Tools &amp; Concepts:</strong> HTML5, CSS3, JavaScript Game Loop, Conditionals &amp; State</p>
+          <div class="card-links">
+            <a href="https://sallal-rgb.github.io/stem205-portfolio/" target="_blank" rel="noopener noreferrer">Live GitHub Pages Site ↗</a>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card" data-category="media">
+          <span class="tag">Cinema &amp; Media</span>
+          <h3>CineVerse — Cinema Portal Concept</h3>
+          <p>
+            Designed and structured a cinema booking and screening portal concept highlighting IMAX and Dolby Atmos 
+            experiences, showtime exploration, and ticket-booking flow.
+          </p>
+          <p class="tech-stack"><strong>Tools &amp; Concepts:</strong> HTML5, UI Layout, Visual Hierarchy, Media Branding</p>
+          <div class="card-links">
+            <a href="https://sallal-rgb.github.io/stem205-portfolio/" target="_blank" rel="noopener noreferrer">View GitHub Pages ↗</a>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card" data-category="business">
+          <span class="tag">Business &amp; Strategy</span>
+          <h3>Personal Portfolio &amp; Interactive Filter (STEM205)</h3>
+          <p>
+            Developed a responsive portfolio website combining business and creative interests with dynamic JavaScript 
+            filtering, dark/light theming, and direct access to my résumé.
+          </p>
+          <p class="tech-stack"><strong>Tools &amp; Concepts:</strong> JavaScript Functions, Loops, Conditionals, GitHub Pages</p>
+          <div class="card-links">
+            <a href="https://github.com/sallal-rgb" target="_blank" rel="noopener noreferrer">GitHub Profile ↗</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Connect / Footer Section -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <h3>Let's Connect</h3>
+        <p>Los Angeles, California • Pacific States University</p>
+      </div>
+      <div class="social-links">
+        <a href="resume.html" class="footer-link">View My Résumé</a>
+        <a href="https://www.instagram.com/sallal.k?knvt=Mjh4bHNnYW4zaHZr" target="_blank" rel="noopener noreferrer" class="footer-link">Instagram ↗</a>
+        <a href="https://github.com/sallal-rgb" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
